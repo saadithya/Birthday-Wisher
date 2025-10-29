@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy – Birthday Wisher</title>
+  <meta name="description" content="Privacy Policy for the Birthday Wisher Chrome Extension">
+  <style>
+    body {
+      font-family: "Segoe UI", Roboto, sans-serif;
+      background: #fff;
+      color: #333;
+      line-height: 1.6;
+      margin: 0;
+      padding: 40px 20px;
+      max-width: 900px;
+    }
+    h1 {
+      color: #ff5e78;
+      text-align: center;
+    }
+    h2 {
+      color: #ff5e78;
+      margin-top: 30px;
+    }
+    a {
+      color: #ff5e78;
+      text-decoration: none;
+    }
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 0.9em;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p><strong>Effective Date:</strong> <script>document.write(new Date().toLocaleDateString());</script></p>
+
+  <p>
+    Birthday Wisher is a Chrome extension designed to help users create personalized birthday greetings 
+    and set simple local reminders. Your privacy and trust are our top priorities.
+  </p>
+
+  <h2>1. Information We Collect</h2>
+  <p>
+    Birthday Wisher does <strong>not collect, store, or transmit any personal data</strong> to external servers.  
+    All information you provide (such as recipient names, dates, and messages) is saved locally 
+    using Chrome’s <code>storage.local</code> API.
+  </p>
+
+  <h2>2. Permissions Used</h2>
+  <ul>
+    <li><strong>storage</strong> – To save your birthday reminders and preferences locally.</li>
+    <li><strong>notifications</strong> and <strong>alarms</strong> – To display birthday reminders on your chosen dates.</li>
+    <li><strong>host_permissions</strong> – 
+      <ul>
+        <li><strong>https://www.youtube.com/*</strong>: Used to allow users to link to public birthday-song videos.</li>
+        <li><strong>https://api.gumroad.com/*</strong>: Used securely to verify optional premium license keys.</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h2>3. Data Sharing</h2>
+  <p>
+    Birthday Wisher does not share any personal data with third parties.  
+    The extension only makes secure, read-only requests to YouTube (to retrieve video links) 
+    and to Gumroad (to validate licenses). No tracking or analytics are included.
+  </p>
+
+  <h2>4. Cookies and Tracking</h2>
+  <p>
+    This extension does not use cookies, analytics, or any tracking technology.
+  </p>
+
+  <h2>5. Security</h2>
+  <p>
+    All communication with YouTube and Gumroad uses secure HTTPS connections.  
+    No personal identifiers or user accounts are involved.
+  </p>
+
+  <h2>6. Updates to This Policy</h2>
+  <p>
+    This Privacy Policy may be updated periodically. The most current version will always be 
+    available on this page.
+  </p>
+
+  <h2>7. Contact</h2>
+  <p>
+    For questions or concerns regarding privacy, please contact:  
+    <a href="mailto:sujith8115@gmail.com">sujith8115@gmail.com</a>
+  </p>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Birthday Wisher. All rights reserved.</p>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  </footer>
+</body>
+</html>
